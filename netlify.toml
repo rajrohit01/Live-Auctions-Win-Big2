@@ -6,6 +6,9 @@
 [build.environment]
   NODE_VERSION = "20"
 
+[[plugins]]
+  package = "@netlify/plugin-functions-install-core"
+
 # API routes redirect to Netlify Functions
 [[redirects]]
   from = "/api/auth/*"
