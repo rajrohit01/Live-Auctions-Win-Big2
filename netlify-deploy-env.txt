@@ -1,0 +1,21 @@
+# MongoDB Connection String (REQUIRED)
+# Get this from MongoDB Atlas - Cluster > Connect > Connect your application
+# Format: mongodb+srv://<username>:<password>@<cluster-name>.mongodb.net/<database>
+MONGODB_URI=mongodb+srv://your_username:your_password@cluster.mongodb.net/bidvault
+
+# JWT Secret (REQUIRED)
+# Generate a random string at least 32 characters long
+# You can use: https://generate-random-strings.com/ or run: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+JWT_SECRET=your-super-secret-jwt-key-min-32-characters
+
+# JWT Expiration
+JWT_EXPIRE=24h
+
+# Client URL (Your Netlify deployment URL)
+CLIENT_URL=https://your-app-name.netlify.app
+
+# Node Environment
+NODE_ENV=production
+
+# Server Port
+PORT=5001
